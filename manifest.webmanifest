@@ -1,21 +1,38 @@
 {
   "id": "/",
-  "name": "StreamVerse",
-  "short_name": "StreamVerse",
+  "name": "VueFlux",
+  "short_name": "VueFlux",
   "lang": "en",
   "dir": "ltr",
-  "categories": ["entertainment"],
+  "categories": [
+    "entertainment"
+  ],
   "orientation": "any",
   "prefer_related_applications": false,
-  "description": "Your channels. Your world. Live television and radio.",
+  "description": "Tune in to the world. A guide to live TV, radio and news.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "background_color": "#08090c",
-  "theme_color": "#101218",
+  "theme_color": "#08090C",
   "icons": [
-    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "/icons/vueflux-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/vueflux-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/vueflux-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }

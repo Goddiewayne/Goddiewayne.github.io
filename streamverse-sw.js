@@ -1,15 +1,26 @@
 /* Shell cache only. Public catalogue uses its integrity-checked IndexedDB cache separately. */
-const CACHE = "streamverse-shell-020b832119b698591db6";
+const CACHE = "streamverse-shell-fc6fdf4f1f385ad2c06b";
 const SHELL = [
   "/",
   "/offline.html",
   "/manifest.webmanifest",
   "/brand-symbol.svg",
+  "/vueflux-symbol.svg",
+  "/vueflux-horizontal.svg",
+  "/vueflux-favicon.svg",
+  "/icons/vueflux-icon-192.png",
+  "/icons/vueflux-icon-512.png",
+  "/icons/vueflux-maskable-512.png",
+  "/icons/vueflux-apple-touch-icon.png",
+  "/brand-horizontal.svg",
+  "/favicon.svg",
+  "/favicon.ico",
+  "/social-preview.png",
   "/brand-wordmark.png",
   "/icons/icon-192.png",
   "/icons/icon-512.png",
   "/icons/maskable-512.png",
-  "/icons/apple-touch-icon.png", "/assets/BrandingJourney-w2CsIPpo.js", "/assets/ChannelBranding-Ba_7Oxda.css", "/assets/ChannelBranding-D0m1SfRu.js", "/assets/ConnectionEmblem-BQaSMrr6.js", "/assets/EventPlayer-DB7mNrv0.js", "/assets/EventPlayer-DTd2dFdv.css", "/assets/MediaJourney-CSMEjO66.js", "/assets/OrientationJourney-BFWilgTp.js", "/assets/SourceJourney-CVZ8a33i.js", "/assets/VerifiedYouTubePlayer-CQNF5kve.js", "/assets/Viewer-DKCMg4m1.js", "/assets/Viewer-KXw_J3Zo.css", "/assets/YouTubePagePlayer-COflomRR.js", "/assets/YouTubePagePlayer-DgU-Y2lg.css", "/assets/branding.worker-CqmUICFU.js", "/assets/browser-media-a4fn1PMS.js", "/assets/catalogue-client-Z61YsfRz.js", "/assets/discovery.worker-BEwgPMOe.js", "/assets/framework-CXnKph_e.js", "/assets/index-CO7Owi39.js", "/assets/index-CcHCXyQh.css", "/assets/layout-segment-context-CTFqqEXA.js", "/assets/media-journey-C9gpGNwX.css", "/assets/playback-recovery-Cr6b0HnF.js", "/assets/playback-session-CWY54DOh.js", "/assets/premium-layout-M3nIZ8U3.css", "/assets/premium-layout-VThpAJ6H.js", "/assets/rolldown-runtime-S-ySWqyJ.js", "/assets/runtime-playback-KwX_wqAN.js", "/assets/shaka-player.compiled-D9u3wLNA.js", "/assets/youtube-Ci1x5ica.js",
+  "/icons/apple-touch-icon.png", "/assets/BrandingJourney-DvH57T2K.js", "/assets/ChannelBranding-Ba_7Oxda.css", "/assets/ChannelBranding-D0m1SfRu.js", "/assets/ConnectionEmblem-BQaSMrr6.js", "/assets/EventPlayer-CvJqhQ7w.js", "/assets/EventPlayer-DTd2dFdv.css", "/assets/MediaJourney-CId6Exrb.js", "/assets/OrientationJourney-CRdsHSbM.js", "/assets/SourceJourney-BGxX85Wo.js", "/assets/VerifiedYouTubePlayer-CQNF5kve.js", "/assets/Viewer-BEY33175.js", "/assets/Viewer-BvHonbzd.css", "/assets/YouTubePagePlayer-COflomRR.js", "/assets/YouTubePagePlayer-DgU-Y2lg.css", "/assets/branding.worker-CqmUICFU.js", "/assets/browser-media-BnhHiOod.js", "/assets/catalogue-client-Z61YsfRz.js", "/assets/discovery.worker-BEwgPMOe.js", "/assets/framework-CXnKph_e.js", "/assets/index-CzE63KDv.css", "/assets/index-eWYu2fXi.js", "/assets/layout-segment-context-lM_ooUbY.js", "/assets/media-journey-C9gpGNwX.css", "/assets/playback-recovery-Cr6b0HnF.js", "/assets/playback-session-CWY54DOh.js", "/assets/premium-layout-D5fh2nvB.js", "/assets/premium-layout-M3nIZ8U3.css", "/assets/rolldown-runtime-S-ySWqyJ.js", "/assets/runtime-playback-KwX_wqAN.js", "/assets/shaka-player.compiled-D9u3wLNA.js", "/assets/youtube-Ci1x5ica.js", "/fonts/Inter-Variable.ttf", "/fonts/Manrope-Variable.ttf", "/fonts/geist-cyrillic-ext.woff2", "/fonts/geist-cyrillic.woff2", "/fonts/geist-latin-ext.woff2", "/fonts/geist-latin.woff2", "/fonts/geist-mono-cyrillic-ext.woff2", "/fonts/geist-mono-cyrillic.woff2", "/fonts/geist-mono-latin-ext.woff2", "/fonts/geist-mono-latin.woff2", "/fonts/geist-mono-symbols2.woff2", "/fonts/geist-mono-vietnamese.woff2", "/fonts/geist-vietnamese.woff2",
 ];
 const origin = self.location.origin;
 self.addEventListener("install", (event) => {

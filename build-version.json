@@ -1,8 +1,8 @@
 {
-  "sourceCommit": "09efe52c07e39be95f60b9f769412ef585ce5599",
+  "sourceCommit": "c60c9b844b6a471abf87e7c389d6bbb726e79a2d",
   "sha256": {
-    "index.html": "4c5bd9ee6a1ab8c5ac9a8ada87de8777a2542c449954aebc08114f7b03b02c59",
-    "index.rsc": "83737a36ea20925229e7456205c01e54df89a7951908e6cb4c04a0cc63c64484",
-    "streamverse-sw.js": "ffecdc21effdddc4926f46eca1b579e001e631b969f6409f5ef4eb700f0d3a96"
+    "index.html": "b1355e1cdca68424d07668fd05f6b4d3b43eebde4c372cb2ed59960caa6cd641",
+    "index.rsc": "24e3a818944a3cbc5b28ef6467c2bb43a7bd0669a8247ae580d368163f051103",
+    "streamverse-sw.js": "e3d5bcadba27ba4e4779f1ff8b32e1ed1b7dd44047ddc94fde244588ca8f5b92"
   }
 }

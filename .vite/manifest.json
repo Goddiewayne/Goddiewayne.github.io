@@ -14,27 +14,27 @@
     "file": "assets/BrandLaunch-DeURK3zE.css",
     "src": "_BrandLaunch-DeURK3zE.css"
   },
-  "_ChannelBranding-Dkmoec0S.css": {
-    "file": "assets/ChannelBranding-Dkmoec0S.css",
-    "src": "_ChannelBranding-Dkmoec0S.css"
+  "_ChannelBranding-DF1du9U_.css": {
+    "file": "assets/ChannelBranding-DF1du9U_.css",
+    "src": "_ChannelBranding-DF1du9U_.css"
   },
-  "_ChannelBranding-HOwDcsqP.js": {
-    "file": "assets/ChannelBranding-HOwDcsqP.js",
+  "_ChannelBranding-Do_bb3bR.js": {
+    "file": "assets/ChannelBranding-Do_bb3bR.js",
     "name": "ChannelBranding",
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
       "_framework-CXnKph_e.js"
     ],
     "css": [
-      "assets/ChannelBranding-Dkmoec0S.css"
+      "assets/ChannelBranding-DF1du9U_.css"
     ]
   },
-  "_ConnectionEmblem-Be6ar6tQ.js": {
-    "file": "assets/ConnectionEmblem-Be6ar6tQ.js",
+  "_ConnectionEmblem-MN__MpB4.js": {
+    "file": "assets/ConnectionEmblem-MN__MpB4.js",
     "name": "ConnectionEmblem",
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
-      "_ChannelBranding-HOwDcsqP.js",
+      "_ChannelBranding-Do_bb3bR.js",
       "_framework-CXnKph_e.js"
     ]
   },
@@ -47,8 +47,8 @@
       "_framework-CXnKph_e.js"
     ]
   },
-  "_browser-media-CSa594tN.js": {
-    "file": "assets/browser-media-CSa594tN.js",
+  "_browser-media-C5tMdsgg.js": {
+    "file": "assets/browser-media-C5tMdsgg.js",
     "name": "browser-media",
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
@@ -90,22 +90,22 @@
     "file": "assets/playback-session-3vq55Bsw.js",
     "name": "playback-session"
   },
-  "_premium-layout-1iSQJdDF.js": {
-    "file": "assets/premium-layout-1iSQJdDF.js",
+  "_premium-layout-BUmyB1Qt.js": {
+    "file": "assets/premium-layout-BUmyB1Qt.js",
     "name": "premium-layout",
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
-      "_ChannelBranding-HOwDcsqP.js",
+      "_ChannelBranding-Do_bb3bR.js",
       "_runtime-playback-DXiHkYKG.js",
       "_framework-CXnKph_e.js"
     ],
     "css": [
-      "assets/premium-layout-JQkp-xj-.css"
+      "assets/premium-layout-DoMk-_tf.css"
     ]
   },
-  "_premium-layout-JQkp-xj-.css": {
-    "file": "assets/premium-layout-JQkp-xj-.css",
-    "src": "_premium-layout-JQkp-xj-.css"
+  "_premium-layout-DoMk-_tf.css": {
+    "file": "assets/premium-layout-DoMk-_tf.css",
+    "src": "_premium-layout-DoMk-_tf.css"
   },
   "_rolldown-runtime-S-ySWqyJ.js": {
     "file": "assets/rolldown-runtime-S-ySWqyJ.js",
@@ -133,14 +133,14 @@
     ]
   },
   "app/event-player/EventPlayer.tsx": {
-    "file": "assets/EventPlayer-CM77Vj6L.js",
+    "file": "assets/EventPlayer-BTbDv7s_.js",
     "name": "EventPlayer",
     "src": "app/event-player/EventPlayer.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
       "_playback-recovery-wFrOMtRG.js",
-      "_browser-media-CSa594tN.js",
+      "_browser-media-C5tMdsgg.js",
       "_youtube-CPSsHl1X.js",
       "_playback-session-3vq55Bsw.js",
       "_framework-CXnKph_e.js"
@@ -150,25 +150,25 @@
     ]
   },
   "app/verification/branding/BrandingJourney.tsx": {
-    "file": "assets/BrandingJourney-CE9u9C4a.js",
+    "file": "assets/BrandingJourney-DDYIcnTZ.js",
     "name": "BrandingJourney",
     "src": "app/verification/branding/BrandingJourney.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
-      "_ChannelBranding-HOwDcsqP.js",
-      "_premium-layout-1iSQJdDF.js",
+      "_ChannelBranding-Do_bb3bR.js",
+      "_premium-layout-BUmyB1Qt.js",
       "_framework-CXnKph_e.js"
     ]
   },
   "app/verification/media/MediaJourney.tsx": {
-    "file": "assets/MediaJourney-BlsxEH_N.js",
+    "file": "assets/MediaJourney-CmPwCyMS.js",
     "name": "MediaJourney",
     "src": "app/verification/media/MediaJourney.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
-      "_browser-media-CSa594tN.js",
+      "_browser-media-C5tMdsgg.js",
       "_youtube-CPSsHl1X.js",
       "_playback-session-3vq55Bsw.js",
       "_framework-CXnKph_e.js"
@@ -178,7 +178,7 @@
     ]
   },
   "app/verification/orientation/OrientationJourney.tsx": {
-    "file": "assets/OrientationJourney-C_WLsOaL.js",
+    "file": "assets/OrientationJourney-BcxbBBEG.js",
     "name": "OrientationJourney",
     "src": "app/verification/orientation/OrientationJourney.tsx",
     "isDynamicEntry": true,
@@ -188,13 +188,13 @@
     ]
   },
   "app/verification/sources/SourceJourney.tsx": {
-    "file": "assets/SourceJourney-CG5q6tJC.js",
+    "file": "assets/SourceJourney-CFKUE6DR.js",
     "name": "SourceJourney",
     "src": "app/verification/sources/SourceJourney.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
-      "_browser-media-CSa594tN.js",
+      "_browser-media-C5tMdsgg.js",
       "_catalogue-client-DxrXXCHt.js",
       "_youtube-CPSsHl1X.js",
       "_framework-CXnKph_e.js"
@@ -204,20 +204,20 @@
     ]
   },
   "app/viewer/Viewer.tsx": {
-    "file": "assets/Viewer-D6gkZUFj.js",
+    "file": "assets/Viewer-Drcl5aIU.js",
     "name": "Viewer",
     "src": "app/viewer/Viewer.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
       "_BrandLaunch-D-zd_Pb2.js",
-      "_ChannelBranding-HOwDcsqP.js",
-      "_ConnectionEmblem-Be6ar6tQ.js",
-      "_premium-layout-1iSQJdDF.js",
+      "_ChannelBranding-Do_bb3bR.js",
+      "_ConnectionEmblem-MN__MpB4.js",
+      "_premium-layout-BUmyB1Qt.js",
       "_VerifiedYouTubePlayer-DLuBEAXQ.js",
       "_runtime-playback-DXiHkYKG.js",
       "_playback-recovery-wFrOMtRG.js",
-      "_browser-media-CSa594tN.js",
+      "_browser-media-C5tMdsgg.js",
       "_catalogue-client-DxrXXCHt.js",
       "_youtube-CPSsHl1X.js",
       "_playback-session-3vq55Bsw.js",
@@ -252,7 +252,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "assets/layout-segment-context-BDVPbc4s.js",
+    "file": "assets/layout-segment-context-BXS9Zvrg.js",
     "name": "layout-segment-context",
     "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -263,7 +263,7 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "assets/index-OmrwG4Rs.js",
+    "file": "assets/index-R7BTyuh6.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
@@ -279,7 +279,7 @@
       "app/youtube-player/YouTubePagePlayer.tsx",
       "virtual:vinext-app-browser-entry",
       "app/verification/media/MediaJourney.tsx",
-      "_ConnectionEmblem-Be6ar6tQ.js",
+      "_ConnectionEmblem-MN__MpB4.js",
       "app/verification/orientation/OrientationJourney.tsx",
       "app/verification/sources/SourceJourney.tsx",
       "app/verification/branding/BrandingJourney.tsx",

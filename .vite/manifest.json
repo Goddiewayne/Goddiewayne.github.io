@@ -1,18 +1,18 @@
 {
-  "_BrandLaunch-6ew4Pdbn.js": {
-    "file": "assets/BrandLaunch-6ew4Pdbn.js",
+  "_BrandLaunch-B6vQrWka.js": {
+    "file": "assets/BrandLaunch-B6vQrWka.js",
     "name": "BrandLaunch",
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
       "_framework-CXnKph_e.js"
     ],
     "css": [
-      "assets/BrandLaunch-Cqv0Q0LO.css"
+      "assets/BrandLaunch-CJv-NbJW.css"
     ]
   },
-  "_BrandLaunch-Cqv0Q0LO.css": {
-    "file": "assets/BrandLaunch-Cqv0Q0LO.css",
-    "src": "_BrandLaunch-Cqv0Q0LO.css"
+  "_BrandLaunch-CJv-NbJW.css": {
+    "file": "assets/BrandLaunch-CJv-NbJW.css",
+    "src": "_BrandLaunch-CJv-NbJW.css"
   },
   "_ChannelBranding-DF1du9U_.css": {
     "file": "assets/ChannelBranding-DF1du9U_.css",
@@ -47,8 +47,8 @@
       "_framework-CXnKph_e.js"
     ]
   },
-  "_browser-media-CZPRF2Zf.js": {
-    "file": "assets/browser-media-CZPRF2Zf.js",
+  "_browser-media-DrQ0R_b0.js": {
+    "file": "assets/browser-media-DrQ0R_b0.js",
     "name": "browser-media",
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
@@ -90,12 +90,12 @@
     "file": "assets/playback-session-3vq55Bsw.js",
     "name": "playback-session"
   },
-  "_premium-layout-B1QrVMnj.css": {
-    "file": "assets/premium-layout-B1QrVMnj.css",
-    "src": "_premium-layout-B1QrVMnj.css"
+  "_premium-layout-D7ZKYzTh.css": {
+    "file": "assets/premium-layout-D7ZKYzTh.css",
+    "src": "_premium-layout-D7ZKYzTh.css"
   },
-  "_premium-layout-DqSPPsvq.js": {
-    "file": "assets/premium-layout-DqSPPsvq.js",
+  "_premium-layout-D8cBNd2x.js": {
+    "file": "assets/premium-layout-D8cBNd2x.js",
     "name": "premium-layout",
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
@@ -104,7 +104,7 @@
       "_framework-CXnKph_e.js"
     ],
     "css": [
-      "assets/premium-layout-B1QrVMnj.css"
+      "assets/premium-layout-D7ZKYzTh.css"
     ]
   },
   "_rolldown-runtime-S-ySWqyJ.js": {
@@ -133,14 +133,14 @@
     ]
   },
   "app/event-player/EventPlayer.tsx": {
-    "file": "assets/EventPlayer-Dor9L-Rt.js",
+    "file": "assets/EventPlayer-B4l1R9Ea.js",
     "name": "EventPlayer",
     "src": "app/event-player/EventPlayer.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
       "_playback-recovery-wFrOMtRG.js",
-      "_browser-media-CZPRF2Zf.js",
+      "_browser-media-DrQ0R_b0.js",
       "_youtube-CPSsHl1X.js",
       "_playback-session-3vq55Bsw.js",
       "_framework-CXnKph_e.js"
@@ -150,25 +150,25 @@
     ]
   },
   "app/verification/branding/BrandingJourney.tsx": {
-    "file": "assets/BrandingJourney-DHFUrdMT.js",
+    "file": "assets/BrandingJourney-B-YceIHi.js",
     "name": "BrandingJourney",
     "src": "app/verification/branding/BrandingJourney.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
       "_ChannelBranding-Do_bb3bR.js",
-      "_premium-layout-DqSPPsvq.js",
+      "_premium-layout-D8cBNd2x.js",
       "_framework-CXnKph_e.js"
     ]
   },
   "app/verification/media/MediaJourney.tsx": {
-    "file": "assets/MediaJourney-CH2Z-y4_.js",
+    "file": "assets/MediaJourney-BmemQGcc.js",
     "name": "MediaJourney",
     "src": "app/verification/media/MediaJourney.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
-      "_browser-media-CZPRF2Zf.js",
+      "_browser-media-DrQ0R_b0.js",
       "_youtube-CPSsHl1X.js",
       "_playback-session-3vq55Bsw.js",
       "_framework-CXnKph_e.js"
@@ -178,7 +178,7 @@
     ]
   },
   "app/verification/orientation/OrientationJourney.tsx": {
-    "file": "assets/OrientationJourney-6PXIqdXG.js",
+    "file": "assets/OrientationJourney-BzifRO0w.js",
     "name": "OrientationJourney",
     "src": "app/verification/orientation/OrientationJourney.tsx",
     "isDynamicEntry": true,
@@ -188,13 +188,13 @@
     ]
   },
   "app/verification/sources/SourceJourney.tsx": {
-    "file": "assets/SourceJourney-Bl5bORyI.js",
+    "file": "assets/SourceJourney-5ujeuijy.js",
     "name": "SourceJourney",
     "src": "app/verification/sources/SourceJourney.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
-      "_browser-media-CZPRF2Zf.js",
+      "_browser-media-DrQ0R_b0.js",
       "_catalogue-client-DxrXXCHt.js",
       "_youtube-CPSsHl1X.js",
       "_framework-CXnKph_e.js"
@@ -204,27 +204,27 @@
     ]
   },
   "app/viewer/Viewer.tsx": {
-    "file": "assets/Viewer-CTzgsP6c.js",
+    "file": "assets/Viewer-BdGOfcjE.js",
     "name": "Viewer",
     "src": "app/viewer/Viewer.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
-      "_BrandLaunch-6ew4Pdbn.js",
+      "_BrandLaunch-B6vQrWka.js",
       "_ChannelBranding-Do_bb3bR.js",
       "_ConnectionEmblem-MN__MpB4.js",
-      "_premium-layout-DqSPPsvq.js",
+      "_premium-layout-D8cBNd2x.js",
       "_VerifiedYouTubePlayer-9nDU932q.js",
       "_runtime-playback-DXiHkYKG.js",
       "_playback-recovery-wFrOMtRG.js",
-      "_browser-media-CZPRF2Zf.js",
+      "_browser-media-DrQ0R_b0.js",
       "_catalogue-client-DxrXXCHt.js",
       "_youtube-CPSsHl1X.js",
       "_playback-session-3vq55Bsw.js",
       "_framework-CXnKph_e.js"
     ],
     "css": [
-      "assets/Viewer-_09YGeB1.css"
+      "assets/Viewer-CZZbB5fx.css"
     ]
   },
   "app/youtube-player/YouTubePagePlayer.tsx": {
@@ -252,7 +252,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "assets/layout-segment-context-DA_U3wFv.js",
+    "file": "assets/layout-segment-context-B-uqOwJX.js",
     "name": "layout-segment-context",
     "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -263,7 +263,7 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "assets/index-WFoXg4PR.js",
+    "file": "assets/index-DEaXek9S.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
@@ -274,7 +274,7 @@
     "dynamicImports": [
       "node_modules/vinext/dist/shims/layout-segment-context.js",
       "app/event-player/EventPlayer.tsx",
-      "_BrandLaunch-6ew4Pdbn.js",
+      "_BrandLaunch-B6vQrWka.js",
       "app/SiteGuard.tsx",
       "app/youtube-player/YouTubePagePlayer.tsx",
       "virtual:vinext-app-browser-entry",

@@ -9,6 +9,12 @@
   ],
   "orientation": "any",
   "prefer_related_applications": false,
+  "related_applications": [
+    {
+      "platform": "webapp",
+      "url": "https://goddiewayne.github.io/manifest.webmanifest?v=vueflux-1"
+    }
+  ],
   "description": "Tune in to the world. A guide to live TV, radio and news.",
   "start_url": "/",
   "scope": "/",

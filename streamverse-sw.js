@@ -1,5 +1,5 @@
 /* Shell cache only. Public catalogue uses its integrity-checked IndexedDB cache separately. */
-const CACHE = "streamverse-shell-2361aac32e9e4970c914";
+const CACHE = "streamverse-shell-f1139767bed2311789f7";
 const SHELL = [
   "/",
   "/offline.html",
@@ -21,7 +21,7 @@ const SHELL = [
   "/icons/icon-192.png",
   "/icons/icon-512.png",
   "/icons/maskable-512.png",
-  "/icons/apple-touch-icon.png", "/assets/BrandLaunch-CklxwmiS.css", "/assets/BrandLaunch-DSuvyreF.js", "/assets/BrandingJourney-C6OjcmZH.js", "/assets/ChannelBranding-C0Na8u8N.js", "/assets/ChannelBranding-DVMHrXeM.css", "/assets/ConnectionEmblem-B4MGM2C9.js", "/assets/ConnectionEmblem-B8xRllWI.css", "/assets/EventPlayer-Bz7TQk5D.js", "/assets/EventPlayer-DTd2dFdv.css", "/assets/MediaJourney-DkskraPh.js", "/assets/OrientationJourney-DIJNaYEw.js", "/assets/SiteGuard-B9QhChea.js", "/assets/SourceJourney-C6PxD5GU.js", "/assets/VerifiedYouTubePlayer-CSgTO970.js", "/assets/Viewer-BCdSlv46.css", "/assets/Viewer-Drlq20d-.js", "/assets/YouTubePagePlayer-BjwTflwo.js", "/assets/YouTubePagePlayer-DgU-Y2lg.css", "/assets/branding.worker-CqmUICFU.js", "/assets/browser-media-DhiAd1Q_.js", "/assets/catalogue-client-Bf9LwBQk.js", "/assets/discovery.worker-BEwgPMOe.js", "/assets/framework-CXnKph_e.js", "/assets/index-Dakedtuo.css", "/assets/index-UYgPY5DN.js", "/assets/layout-segment-context-BoAWBg_b.js", "/assets/media-journey-C9gpGNwX.css", "/assets/playback-recovery-DBfsc6He.js", "/assets/playback-session-D6yxGe5q.js", "/assets/premium-layout-CHwkDCht.css", "/assets/premium-layout-DQT9LIWv.js", "/assets/rolldown-runtime-S-ySWqyJ.js", "/assets/runtime-playback-WKhh6ZcO.js", "/assets/shaka-player.compiled-Ci1AvlkY.js", "/assets/youtube-BiADa-ky.js", "/fonts/Inter-Variable.ttf", "/fonts/Manrope-Variable.ttf", "/fonts/geist-cyrillic-ext.woff2", "/fonts/geist-cyrillic.woff2", "/fonts/geist-latin-ext.woff2", "/fonts/geist-latin.woff2", "/fonts/geist-mono-cyrillic-ext.woff2", "/fonts/geist-mono-cyrillic.woff2", "/fonts/geist-mono-latin-ext.woff2", "/fonts/geist-mono-latin.woff2", "/fonts/geist-mono-symbols2.woff2", "/fonts/geist-mono-vietnamese.woff2", "/fonts/geist-vietnamese.woff2",
+  "/icons/apple-touch-icon.png", "/assets/BrandLaunch-CklxwmiS.css", "/assets/BrandLaunch-DSuvyreF.js", "/assets/BrandingJourney-C6OjcmZH.js", "/assets/ChannelBranding-C0Na8u8N.js", "/assets/ChannelBranding-DVMHrXeM.css", "/assets/ConnectionEmblem-B4MGM2C9.js", "/assets/ConnectionEmblem-B8xRllWI.css", "/assets/EventPlayer-BxvApULH.js", "/assets/EventPlayer-DTd2dFdv.css", "/assets/MediaJourney-UKWXIi2f.js", "/assets/OrientationJourney-5eFCehG6.js", "/assets/SiteGuard-B9QhChea.js", "/assets/SourceJourney-Lc7cfJ5x.js", "/assets/VerifiedYouTubePlayer-CSgTO970.js", "/assets/Viewer-CCBUlGz3.js", "/assets/Viewer-rCDFQbOV.css", "/assets/YouTubePagePlayer-BjwTflwo.js", "/assets/YouTubePagePlayer-DgU-Y2lg.css", "/assets/branding.worker-CqmUICFU.js", "/assets/browser-media-CGz4s7Gb.js", "/assets/catalogue-client-Bf9LwBQk.js", "/assets/discovery.worker-BEwgPMOe.js", "/assets/framework-CXnKph_e.js", "/assets/index-Dakedtuo.css", "/assets/index-FMQfdVaX.js", "/assets/layout-segment-context-CBl2wSJN.js", "/assets/media-journey-C9gpGNwX.css", "/assets/playback-recovery-DBfsc6He.js", "/assets/playback-session-D6yxGe5q.js", "/assets/premium-layout-CHwkDCht.css", "/assets/premium-layout-DQT9LIWv.js", "/assets/rolldown-runtime-S-ySWqyJ.js", "/assets/runtime-playback-WKhh6ZcO.js", "/assets/shaka-player.compiled-Ci1AvlkY.js", "/assets/youtube-BiADa-ky.js", "/fonts/Inter-Variable.ttf", "/fonts/Manrope-Variable.ttf", "/fonts/geist-cyrillic-ext.woff2", "/fonts/geist-cyrillic.woff2", "/fonts/geist-latin-ext.woff2", "/fonts/geist-latin.woff2", "/fonts/geist-mono-cyrillic-ext.woff2", "/fonts/geist-mono-cyrillic.woff2", "/fonts/geist-mono-latin-ext.woff2", "/fonts/geist-mono-latin.woff2", "/fonts/geist-mono-symbols2.woff2", "/fonts/geist-mono-vietnamese.woff2", "/fonts/geist-vietnamese.woff2",
 ];
 const origin = self.location.origin;
 
@@ -205,6 +205,10 @@ self.addEventListener("activate", (event) => {
 self.addEventListener("fetch", (event) => {
   const request = event.request,
     url = new URL(request.url);
+  /* The advert-blocking check asks advert servers directly to learn whether the DEVICE blocks
+     them (its DNS). Answering it from this worker's own filter would make every device look
+     protected, so marked probes go straight to the network. */
+  if (url.origin !== origin && url.searchParams.has("sv-ad-probe")) return;
   /* Cross-origin ad, pop-under and tracker filtering — the network half of the site's
      AdGuard layer. Same-origin requests and every non-GET, authorized or ranged request
      stay completely untouched below, exactly as before. A blocked request is answered

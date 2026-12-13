@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>PayloadContent</key>
+  <array>
+    <dict>
+      <key>DNSSettings</key>
+      <dict>
+        <key>DNSProtocol</key>
+        <string>HTTPS</string>
+        <key>ServerURL</key>
+        <string>https://dns.adguard-dns.com/dns-query</string>
+      </dict>
+      <key>PayloadDescription</key>
+      <string>Blocks advert servers on this device with AdGuard DNS.</string>
+      <key>PayloadDisplayName</key>
+      <string>VueFlux advert blocking (AdGuard DNS)</string>
+      <key>PayloadIdentifier</key>
+      <string>io.github.goddiewayne.vueflux.adblock.dns</string>
+      <key>PayloadType</key>
+      <string>com.apple.dnsSettings.managed</string>
+      <key>PayloadUUID</key>
+      <string>6E2B4C1A-8F3D-4B7E-9A15-2C7D0E5F9B31</string>
+      <key>PayloadVersion</key>
+      <integer>1</integer>
+    </dict>
+  </array>
+  <key>PayloadDescription</key>
+  <string>Turns on AdGuard DNS so adverts inside channel players are blocked. Remove it any time in Settings → General → VPN &amp; Device Management.</string>
+  <key>PayloadDisplayName</key>
+  <string>VueFlux advert blocking</string>
+  <key>PayloadIdentifier</key>
+  <string>io.github.goddiewayne.vueflux.adblock</string>
+  <key>PayloadRemovalDisallowed</key>
+  <false/>
+  <key>PayloadType</key>
+  <string>Configuration</string>
+  <key>PayloadUUID</key>
+  <string>B4A7D2E9-3C61-4F08-8D2B-71E95A0C6F44</string>
+  <key>PayloadVersion</key>
+  <integer>1</integer>
+</dict>
+</plist>

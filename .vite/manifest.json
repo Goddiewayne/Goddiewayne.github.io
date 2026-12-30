@@ -45,33 +45,33 @@
       "assets/ConnectionEmblem-B8xRllWI.css"
     ]
   },
-  "_VerifiedYouTubePlayer-3T6CaOU-.js": {
-    "file": "assets/VerifiedYouTubePlayer-3T6CaOU-.js",
+  "_VerifiedYouTubePlayer-BzvpoXZb.js": {
+    "file": "assets/VerifiedYouTubePlayer-BzvpoXZb.js",
     "name": "VerifiedYouTubePlayer",
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
-      "_youtube-QtnXR08x.js",
+      "_youtube-BRZHBDSp.js",
       "_framework-CXnKph_e.js"
     ]
   },
-  "_browser-media-y0OkBbt6.js": {
-    "file": "assets/browser-media-y0OkBbt6.js",
+  "_browser-media-BdeTbS87.js": {
+    "file": "assets/browser-media-BdeTbS87.js",
     "name": "browser-media",
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
       "virtual:vinext-app-browser-entry",
-      "_runtime-playback-DkxVlkq7.js",
-      "_youtube-QtnXR08x.js"
+      "_runtime-playback-Bglxyx3V.js",
+      "_youtube-BRZHBDSp.js"
     ],
     "dynamicImports": [
       "node_modules/shaka-player/dist/shaka-player.compiled.js"
     ]
   },
-  "_catalogue-client-BedNx9WA.js": {
-    "file": "assets/catalogue-client-BedNx9WA.js",
+  "_catalogue-client-SuD54j0l.js": {
+    "file": "assets/catalogue-client-SuD54j0l.js",
     "name": "catalogue-client",
     "imports": [
-      "_youtube-QtnXR08x.js"
+      "_youtube-BRZHBDSp.js"
     ]
   },
   "_framework-CXnKph_e.js": {
@@ -85,48 +85,49 @@
     "file": "assets/media-journey-C9gpGNwX.css",
     "src": "_media-journey-C9gpGNwX.css"
   },
-  "_playback-recovery-BkpMJZ-L.js": {
-    "file": "assets/playback-recovery-BkpMJZ-L.js",
+  "_playback-recovery-CpCCoJKW.js": {
+    "file": "assets/playback-recovery-CpCCoJKW.js",
     "name": "playback-recovery",
     "imports": [
-      "_runtime-playback-DkxVlkq7.js",
-      "_youtube-QtnXR08x.js"
+      "_runtime-playback-Bglxyx3V.js",
+      "_browser-media-BdeTbS87.js",
+      "_youtube-BRZHBDSp.js"
     ]
   },
   "_playback-session-j25-YpTS.js": {
     "file": "assets/playback-session-j25-YpTS.js",
     "name": "playback-session"
   },
-  "_premium-layout-c_P4IXDW.js": {
-    "file": "assets/premium-layout-c_P4IXDW.js",
+  "_premium-layout-CKBzkSbW.js": {
+    "file": "assets/premium-layout-CKBzkSbW.js",
     "name": "premium-layout",
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
       "_ChannelBranding-B36pEI_Q.js",
-      "_runtime-playback-DkxVlkq7.js",
+      "_runtime-playback-Bglxyx3V.js",
       "_framework-CXnKph_e.js"
     ],
     "css": [
-      "assets/premium-layout-ueMZTjRQ.css"
+      "assets/premium-layout-D688NKR4.css"
     ]
   },
-  "_premium-layout-ueMZTjRQ.css": {
-    "file": "assets/premium-layout-ueMZTjRQ.css",
-    "src": "_premium-layout-ueMZTjRQ.css"
+  "_premium-layout-D688NKR4.css": {
+    "file": "assets/premium-layout-D688NKR4.css",
+    "src": "_premium-layout-D688NKR4.css"
   },
   "_rolldown-runtime-S-ySWqyJ.js": {
     "file": "assets/rolldown-runtime-S-ySWqyJ.js",
     "name": "rolldown-runtime"
   },
-  "_runtime-playback-DkxVlkq7.js": {
-    "file": "assets/runtime-playback-DkxVlkq7.js",
+  "_runtime-playback-Bglxyx3V.js": {
+    "file": "assets/runtime-playback-Bglxyx3V.js",
     "name": "runtime-playback",
     "imports": [
-      "_youtube-QtnXR08x.js"
+      "_youtube-BRZHBDSp.js"
     ]
   },
-  "_youtube-QtnXR08x.js": {
-    "file": "assets/youtube-QtnXR08x.js",
+  "_youtube-BRZHBDSp.js": {
+    "file": "assets/youtube-BRZHBDSp.js",
     "name": "youtube"
   },
   "app/SiteGuard.tsx": {
@@ -140,15 +141,15 @@
     ]
   },
   "app/event-player/EventPlayer.tsx": {
-    "file": "assets/EventPlayer-CDXBJKk9.js",
+    "file": "assets/EventPlayer-B3vEsV2k.js",
     "name": "EventPlayer",
     "src": "app/event-player/EventPlayer.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
-      "_playback-recovery-BkpMJZ-L.js",
-      "_browser-media-y0OkBbt6.js",
-      "_youtube-QtnXR08x.js",
+      "_playback-recovery-CpCCoJKW.js",
+      "_browser-media-BdeTbS87.js",
+      "_youtube-BRZHBDSp.js",
       "_playback-session-j25-YpTS.js",
       "_framework-CXnKph_e.js"
     ],
@@ -157,26 +158,26 @@
     ]
   },
   "app/verification/branding/BrandingJourney.tsx": {
-    "file": "assets/BrandingJourney-CwvlyTF2.js",
+    "file": "assets/BrandingJourney-DD7Luych.js",
     "name": "BrandingJourney",
     "src": "app/verification/branding/BrandingJourney.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
       "_ChannelBranding-B36pEI_Q.js",
-      "_premium-layout-c_P4IXDW.js",
+      "_premium-layout-CKBzkSbW.js",
       "_framework-CXnKph_e.js"
     ]
   },
   "app/verification/media/MediaJourney.tsx": {
-    "file": "assets/MediaJourney-Tubcxn7g.js",
+    "file": "assets/MediaJourney-CNpeuzZP.js",
     "name": "MediaJourney",
     "src": "app/verification/media/MediaJourney.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
-      "_browser-media-y0OkBbt6.js",
-      "_youtube-QtnXR08x.js",
+      "_browser-media-BdeTbS87.js",
+      "_youtube-BRZHBDSp.js",
       "_playback-session-j25-YpTS.js",
       "_framework-CXnKph_e.js"
     ],
@@ -185,7 +186,7 @@
     ]
   },
   "app/verification/orientation/OrientationJourney.tsx": {
-    "file": "assets/OrientationJourney-CFCemEhs.js",
+    "file": "assets/OrientationJourney-BBQBWEXW.js",
     "name": "OrientationJourney",
     "src": "app/verification/orientation/OrientationJourney.tsx",
     "isDynamicEntry": true,
@@ -195,15 +196,15 @@
     ]
   },
   "app/verification/sources/SourceJourney.tsx": {
-    "file": "assets/SourceJourney-C92E122C.js",
+    "file": "assets/SourceJourney-DCrDLvBg.js",
     "name": "SourceJourney",
     "src": "app/verification/sources/SourceJourney.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
-      "_browser-media-y0OkBbt6.js",
-      "_catalogue-client-BedNx9WA.js",
-      "_youtube-QtnXR08x.js",
+      "_browser-media-BdeTbS87.js",
+      "_catalogue-client-SuD54j0l.js",
+      "_youtube-BRZHBDSp.js",
       "_framework-CXnKph_e.js"
     ],
     "css": [
@@ -211,7 +212,7 @@
     ]
   },
   "app/viewer/Viewer.tsx": {
-    "file": "assets/Viewer-BGDQ0HXe.js",
+    "file": "assets/Viewer-DPPz4gbT.js",
     "name": "Viewer",
     "src": "app/viewer/Viewer.tsx",
     "isDynamicEntry": true,
@@ -220,29 +221,29 @@
       "_BrandLaunch-CWUaBtks.js",
       "_ChannelBranding-B36pEI_Q.js",
       "_ConnectionEmblem-D6CxKKia.js",
-      "_premium-layout-c_P4IXDW.js",
-      "_VerifiedYouTubePlayer-3T6CaOU-.js",
-      "_runtime-playback-DkxVlkq7.js",
-      "_playback-recovery-BkpMJZ-L.js",
-      "_browser-media-y0OkBbt6.js",
-      "_catalogue-client-BedNx9WA.js",
-      "_youtube-QtnXR08x.js",
+      "_premium-layout-CKBzkSbW.js",
+      "_VerifiedYouTubePlayer-BzvpoXZb.js",
+      "_runtime-playback-Bglxyx3V.js",
+      "_playback-recovery-CpCCoJKW.js",
+      "_browser-media-BdeTbS87.js",
+      "_catalogue-client-SuD54j0l.js",
+      "_youtube-BRZHBDSp.js",
       "_playback-session-j25-YpTS.js",
       "_framework-CXnKph_e.js"
     ],
     "css": [
-      "assets/Viewer-DJvOe1Cx.css"
+      "assets/Viewer-B9cdWhD1.css"
     ]
   },
   "app/youtube-player/YouTubePagePlayer.tsx": {
-    "file": "assets/YouTubePagePlayer-cW_QqHPD.js",
+    "file": "assets/YouTubePagePlayer-CFIkzSiP.js",
     "name": "YouTubePagePlayer",
     "src": "app/youtube-player/YouTubePagePlayer.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
-      "_VerifiedYouTubePlayer-3T6CaOU-.js",
-      "_youtube-QtnXR08x.js",
+      "_VerifiedYouTubePlayer-BzvpoXZb.js",
+      "_youtube-BRZHBDSp.js",
       "_framework-CXnKph_e.js"
     ],
     "css": [
@@ -259,7 +260,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "assets/layout-segment-context-C8YEjOsg.js",
+    "file": "assets/layout-segment-context-CpxRnKDQ.js",
     "name": "layout-segment-context",
     "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -270,7 +271,7 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "assets/index-B6BwcRDX.js",
+    "file": "assets/index-ChlRr2MV.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
